@@ -6,9 +6,9 @@ export default function InfoTicker(){
 
 const items = [
 "MON-SUN: 8AM - 8PM",
-"9 OGUNDANA ST, OFF ALLEN AVENUE, ALLEN, IKEJA 100212, LAGOS",
+"123 Medical Plaza, Suite 200New York, NY 10001",
 "MON-SUN: 8AM - 8PM",
-"9 OGUNDANA ST, OFF ALLEN AVENUE, ALLEN, IKEJA 100212, LAGOS"
+"123 Medical Plaza, Suite 200New York, NY 10001"
 ];
 
 return(
